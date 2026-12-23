@@ -1,0 +1,9 @@
+.claude
+.git
+node_modules
+.next
+out
+coverage
+tests
+e2e
+test-results
